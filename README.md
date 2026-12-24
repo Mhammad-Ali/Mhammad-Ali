@@ -30,6 +30,8 @@ Six of these projects work on one subject, South Asian air quality, across the w
 | [**South Asia Airshed Knowledge Graph**](https://github.com/Mhammad-Ali/south-asia-airshed-graph) | Graph of air-quality stations linked into airsheds across Pakistan and India | 627 stations · 42 cross-border links | `Neo4j` `Python` |
 | [**Air Quality Pipeline Orchestration**](https://github.com/Mhammad-Ali/pakistan-air-quality-orchestration) | Daily load → dbt build → quality gate, plus weekly model retraining | Daily run ~37 s · 26 tests passing | `Airflow` `dbt` `MLflow` |
 
+**Course work on GitHub:** DevOps with Docker [part 1](https://github.com/Mhammad-Ali/devops-with-docker-part1) · [part 2](https://github.com/Mhammad-Ali/devops-with-docker-part2) · [part 3](https://github.com/Mhammad-Ali/devops-with-docker-part3) · [deployment pipeline](https://github.com/Mhammad-Ali/express-app-pipeline) (University of Helsinki × Eficode)
+
 ## ◆ Research
 
 **How Pakistani Users Really Ask: Real vs. LLM-Generated Code-Switched Queries for Retrieval-Augmented Generation**
@@ -94,15 +96,6 @@ Most client repositories are private; I'm happy to walk through their architectu
 ![AWS](https://img.shields.io/badge/AWS-3B434D?style=flat-square&logo=amazonwebservices&logoColor=white)
 ![Azure](https://img.shields.io/badge/Azure-3B434D?style=flat-square&logo=microsoftazure&logoColor=white)
 ![n8n](https://img.shields.io/badge/n8n-3B434D?style=flat-square&logo=n8n&logoColor=white)
-
-## ◆ Certifications
-
-- CS50's Introduction to Artificial Intelligence with Python, Harvard
-- CS50's Introduction to Databases with SQL, Harvard
-- dbt Fundamentals, dbt Labs
-- DevOps with Docker: Docker compose, University of Helsinki × Eficode ([part 1](https://github.com/Mhammad-Ali/devops-with-docker-part1) · [part 2](https://github.com/Mhammad-Ali/devops-with-docker-part2) · [part 3](https://github.com/Mhammad-Ali/devops-with-docker-part3) · [pipeline](https://github.com/Mhammad-Ali/express-app-pipeline))
-- Elements of AI (2 ECTS) and Ethics of AI (2 ECTS), University of Helsinki
-- AWS Academy Graduate – Cloud Foundations · Essentials with Azure Fundamentals (Microsoft) · Introduction to Cloud Computing (IBM)
 
 ## ◆ Currently exploring
 
