@@ -4,12 +4,13 @@
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammmadali07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
+  <a href="https://www.upwork.com/freelancers/~01fbea36da477f16a7"><img src="https://img.shields.io/badge/Upwork%20Top%20Rated%20Plus%20·%20100%25%20JSS-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus, 100% Job Success" /></a>
+  <a href="mailto:alimohammad3588@gmail.com"><img src="https://img.shields.io/badge/alimohammad3588%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email alimohammad3588@gmail.com" /></a>
 </p>
 
 I build **AI agents, LLM and RAG systems, and the data pipelines underneath them**, and I measure them on real data before calling them done.
 
-- 🎓 BS Computer Science, FAST-NUCES Islamabad (2026); preparing for a master's in **Data Engineering & AI**
-- 💼 AI Engineer at Logixsy Technologies (Sep 2025 – Dec 2026): AI agents, RAG over company knowledge bases, FastAPI services
+- 🎓 BS Computer Science, FAST-NUCES Islamabad (2026)
 - ⭐ Upwork Top Rated Plus · 100% Job Success · 428+ hours on Upwork · 40+ projects delivered across my freelance work
 - 📄 Research preprint on code-switched Urdu–English retrieval for RAG
 
