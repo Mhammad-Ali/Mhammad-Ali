@@ -70,7 +70,30 @@ Most client repositories are private; I'm happy to walk through their architectu
 
 **Also worked with** (client work, courses and earlier projects)
 
-LangChain · OpenAI · Anthropic · Gemini · Hugging Face · MCP · PyTorch · TensorFlow · OpenCV · MediaPipe · MongoDB · Redis · Supabase · Pinecone · Qdrant · TypeScript · Node.js · React · Kotlin · Kubernetes · Jenkins · AWS · Azure · n8n
+![LangChain](https://img.shields.io/badge/LangChain-3B434D?style=flat-square&logo=langchain&logoColor=white)
+![OpenAI](https://img.shields.io/badge/OpenAI-3B434D?style=flat-square&logo=openai&logoColor=white)
+![Anthropic](https://img.shields.io/badge/Anthropic-3B434D?style=flat-square&logo=anthropic&logoColor=white)
+![Gemini](https://img.shields.io/badge/Gemini-3B434D?style=flat-square&logo=googlegemini&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-3B434D?style=flat-square&logo=huggingface&logoColor=white)
+![MCP](https://img.shields.io/badge/MCP-3B434D?style=flat-square)
+![PyTorch](https://img.shields.io/badge/PyTorch-3B434D?style=flat-square&logo=pytorch&logoColor=white)
+![TensorFlow](https://img.shields.io/badge/TensorFlow-3B434D?style=flat-square&logo=tensorflow&logoColor=white)
+![OpenCV](https://img.shields.io/badge/OpenCV-3B434D?style=flat-square&logo=opencv&logoColor=white)
+![MediaPipe](https://img.shields.io/badge/MediaPipe-3B434D?style=flat-square&logo=mediapipe&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-3B434D?style=flat-square&logo=mongodb&logoColor=white)
+![Redis](https://img.shields.io/badge/Redis-3B434D?style=flat-square&logo=redis&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3B434D?style=flat-square&logo=supabase&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-3B434D?style=flat-square)
+![Qdrant](https://img.shields.io/badge/Qdrant-3B434D?style=flat-square)
+![TypeScript](https://img.shields.io/badge/TypeScript-3B434D?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-3B434D?style=flat-square&logo=nodedotjs&logoColor=white)
+![React](https://img.shields.io/badge/React-3B434D?style=flat-square&logo=react&logoColor=white)
+![Kotlin](https://img.shields.io/badge/Kotlin-3B434D?style=flat-square&logo=kotlin&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-3B434D?style=flat-square&logo=kubernetes&logoColor=white)
+![Jenkins](https://img.shields.io/badge/Jenkins-3B434D?style=flat-square&logo=jenkins&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-3B434D?style=flat-square&logo=amazonwebservices&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-3B434D?style=flat-square&logo=microsoftazure&logoColor=white)
+![n8n](https://img.shields.io/badge/n8n-3B434D?style=flat-square&logo=n8n&logoColor=white)
 
 ## ◆ Certifications
 
