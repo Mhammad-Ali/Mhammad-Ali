@@ -1,5 +1,6 @@
-<h1 align="center">Muhammad Ali</h1>
-<h3 align="center">AI Engineer · Data Engineer · Full-Stack Developer</h3>
+<p align="center">
+  <img src="banner.png" alt="Muhammad Ali: AI Engineer and Data Engineer. LLM agents, RAG, data pipelines and evaluation" width="100%" />
+</p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/muhammmadali07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
