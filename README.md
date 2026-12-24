@@ -11,12 +11,14 @@ I build **AI agents, LLM and RAG systems, and the data pipelines underneath them
 
 - 🎓 BS Computer Science, FAST-NUCES Islamabad (2026); preparing for a master's in **Data Engineering & AI**
 - 💼 AI Engineer at Logixsy Technologies (Sep 2025 – Dec 2026): AI agents, RAG over company knowledge bases, FastAPI services
-- ⭐ Top Rated Plus on Upwork with 100% Job Success: 40+ projects and 428+ hours for international clients
+- ⭐ Upwork Top Rated Plus · 100% Job Success · 428+ hours on Upwork · 40+ projects delivered across my freelance work
 - 📄 Research preprint on code-switched Urdu–English retrieval for RAG
 
 ---
 
 ## ◆ Featured projects
+
+Six of these projects work on one subject, South Asian air quality, across the whole data lifecycle: ingestion, warehousing, a data lake, stream processing, forecasting, orchestration and a knowledge graph.
 
 | Project | What it does | Result | Built with |
 |---|---|---|---|
@@ -31,13 +33,13 @@ I build **AI agents, LLM and RAG systems, and the data pipelines underneath them
 ## ◆ Research
 
 **How Pakistani Users Really Ask: Real vs. LLM-Generated Code-Switched Queries for Retrieval-Augmented Generation**
-Preprint submitted to Preprints.org (Dec 2026, under screening) · [code and data](https://github.com/Mhammad-Ali/pk-codeswitch-rag)
+Manuscript submitted to Preprints.org (Dec 2026, screening in progress) · [code and data](https://github.com/Mhammad-Ali/pk-codeswitch-rag)
 
 Real and LLM-generated Roman Urdu–English queries differ sharply in language mixing (Code-Mixing Index 7.3 vs 39.5), and BGE-M3's 18.9-point Recall@5 lead over BM25 on real queries disappears on synthetic ones.
 
 ## ◆ Client work
 
-- **SaaS subscription platform:** built end to end for a client who invested $2,600; it earned $11,700 in its first 45 days, with 216+ paying users on a $40/month plan (client name private)
+- **SaaS subscription platform:** built end to end for a client after a $2,600 development investment; the product generated $11,700 in customer payments in its first 45 days and reached 216+ paying users on a $40/month plan (client name private)
 - **AI agents, RAG apps and automation** for businesses: chatbots, document Q&A and n8n / HubSpot workflows
 - **NextShot** (final year project): Android app for real-time cricket batting analysis with pose estimation
 
@@ -45,57 +47,30 @@ Most client repositories are private; I'm happy to walk through their architectu
 
 ## ◆ Tech stack
 
-**Data engineering**
+**Core: used in my public projects**
+
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
+![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
 ![dbt](https://img.shields.io/badge/dbt-FF694B?style=flat-square&logo=dbt&logoColor=white)
-![Apache Spark](https://img.shields.io/badge/Apache%20Spark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/PySpark-E25A1C?style=flat-square&logo=apachespark&logoColor=white)
 ![Apache Kafka](https://img.shields.io/badge/Apache%20Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
 ![Apache Flink](https://img.shields.io/badge/Flink%20SQL-E6526F?style=flat-square&logo=apacheflink&logoColor=white)
 ![Apache Airflow](https://img.shields.io/badge/Airflow-017CEE?style=flat-square&logo=apacheairflow&logoColor=white)
 ![Neo4j](https://img.shields.io/badge/Neo4j-4581C3?style=flat-square&logo=neo4j&logoColor=white)
-
-**AI & LLM**
 ![LangGraph](https://img.shields.io/badge/LangGraph-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![Anthropic](https://img.shields.io/badge/Anthropic-191919?style=flat-square&logo=anthropic&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![RAG](https://img.shields.io/badge/RAG%20·%20Hybrid%20search-0F766E?style=flat-square)
-![MCP](https://img.shields.io/badge/MCP-000000?style=flat-square)
-
-**Databases & vector stores**
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![pgvector](https://img.shields.io/badge/pgvector-336791?style=flat-square)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Pinecone](https://img.shields.io/badge/Pinecone-000000?style=flat-square)
-![Qdrant](https://img.shields.io/badge/Qdrant-DC244C?style=flat-square)
-
-**Machine learning**
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-FF6F00?style=flat-square&logo=tensorflow&logoColor=white)
 ![MLflow](https://img.shields.io/badge/MLflow-0194E2?style=flat-square&logo=mlflow&logoColor=white)
-![pandas](https://img.shields.io/badge/pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat-square&logo=opencv&logoColor=white)
-
-**Languages, backend & web**
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![SQL](https://img.shields.io/badge/SQL-336791?style=flat-square)
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-
-**Cloud & DevOps**
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub%20Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
-![Jenkins](https://img.shields.io/badge/Jenkins-D24939?style=flat-square&logo=jenkins&logoColor=white)
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white)
-![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+
+**Also worked with** (client work, courses and earlier projects)
+
+LangChain · OpenAI · Anthropic · Gemini · Hugging Face · MCP · PyTorch · TensorFlow · OpenCV · MediaPipe · MongoDB · Redis · Supabase · Pinecone · Qdrant · TypeScript · Node.js · React · Kotlin · Kubernetes · Jenkins · AWS · Azure · n8n
 
 ## ◆ Certifications
 
@@ -112,4 +87,4 @@ Multi-agent orchestration · Model Context Protocol (MCP) · hybrid search and r
 
 ---
 
-<p align="center">Open to conversations about AI engineering, data engineering and research.</p>
+<p align="center">Open to AI engineering and data engineering roles, research collaborations, and conversations about building intelligent systems.</p>
