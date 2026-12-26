@@ -39,11 +39,18 @@ Manuscript submitted to Preprints.org (Dec 2026, screening in progress) · [code
 
 Real and LLM-generated Roman Urdu–English queries differ sharply in language mixing (Code-Mixing Index 7.3 vs 39.5), and BGE-M3's 18.9-point Recall@5 lead over BM25 on real queries disappears on synthetic ones.
 
+## ◆ Final year project
+
+**NextShot: AI-powered cricket batting analysis** (FAST-NUCES, 2026)
+
+A mobile app prototype that uses computer vision and pose estimation to analyze cricket batting technique. The idea is a professional batting coach available 24/7 on your own smartphone, for players who don't have access to one. Built in a team of three.
+
+`Computer Vision` `Pose Estimation` `Android`
+
 ## ◆ Client work
 
 - **SaaS subscription platform:** built end to end for a client after a $2,600 development investment; the product generated $11,700 in customer payments in its first 45 days and reached 216+ paying users on a $40/month plan (client name private)
 - **AI agents, RAG apps and automation** for businesses: chatbots, document Q&A and n8n / HubSpot workflows
-- **NextShot** (final year project): Android app for real-time cricket batting analysis with pose estimation
 
 Most client repositories are private; I'm happy to walk through their architecture.
 
