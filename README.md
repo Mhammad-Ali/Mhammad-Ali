@@ -8,7 +8,7 @@
   <a href="mailto:alimohammad3588@gmail.com"><img src="https://img.shields.io/badge/alimohammad3588%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email alimohammad3588@gmail.com" /></a>
 </p>
 
-I build **AI agents, LLM and RAG systems, and the data pipelines underneath them**, and I measure them on real data before calling them done.
+I build LLM-powered agents and RAG systems, along with the data pipelines behind them. I evaluate them on real data and document the trade-offs before calling them done.
 
 - 🎓 BS Computer Science, FAST-NUCES Islamabad (2026)
 - ⭐ Upwork Top Rated Plus · 100% Job Success · 428+ hours on Upwork · 40+ projects delivered across my freelance work
