@@ -12,13 +12,13 @@ I build LLM-powered agents and RAG systems, along with the data pipelines behind
 
 - 🎓 BS Computer Science, FAST-NUCES Islamabad (2026)
 - ⭐ Upwork Top Rated Plus · 100% Job Success · 428+ hours on Upwork · 40+ projects delivered across my freelance work
-- 📄 Research preprint on code-switched Urdu–English retrieval for RAG
+- 📄 Research manuscript submitted to Preprints.org: Roman Urdu–English retrieval for RAG
 
 ---
 
 ## ◆ Featured projects
 
-Six of these projects work on one subject, South Asian air quality, across the whole data lifecycle: ingestion, warehousing, a data lake, stream processing, forecasting, orchestration and a knowledge graph.
+Six of these projects are connected and share one real-world problem: South Asian air quality. The warehouse feeds the forecasting models, Airflow runs both, and the data lake feeds the streaming alerts and the knowledge graph. Together they cover ingestion, data lakes, warehousing, stream processing, forecasting, orchestration and graph analytics.
 
 | Project | What it does | Result | Built with |
 |---|---|---|---|
@@ -30,7 +30,7 @@ Six of these projects work on one subject, South Asian air quality, across the w
 | [**South Asia Airshed Knowledge Graph**](https://github.com/Mhammad-Ali/south-asia-airshed-graph) | Graph of air-quality stations linked into airsheds across Pakistan and India | 627 stations · 42 cross-border links | `Neo4j` `Python` |
 | [**Air Quality Pipeline Orchestration**](https://github.com/Mhammad-Ali/pakistan-air-quality-orchestration) | Daily load → dbt build → quality gate, plus weekly model retraining | Daily run ~37 s · 26 tests passing | `Airflow` `dbt` `MLflow` |
 
-**Course work on GitHub:** DevOps with Docker [part 1](https://github.com/Mhammad-Ali/devops-with-docker-part1) · [part 2](https://github.com/Mhammad-Ali/devops-with-docker-part2) · [part 3](https://github.com/Mhammad-Ali/devops-with-docker-part3) · [deployment pipeline](https://github.com/Mhammad-Ali/express-app-pipeline) (University of Helsinki × Eficode)
+**Coursework repositories:** DevOps with Docker [part 1](https://github.com/Mhammad-Ali/devops-with-docker-part1) · [part 2](https://github.com/Mhammad-Ali/devops-with-docker-part2) · [part 3](https://github.com/Mhammad-Ali/devops-with-docker-part3) · [deployment pipeline](https://github.com/Mhammad-Ali/express-app-pipeline) (University of Helsinki × Eficode)
 
 ## ◆ Research
 
@@ -49,7 +49,7 @@ A mobile app prototype that uses computer vision and pose estimation to analyze 
 
 ## ◆ Client work
 
-- **SaaS subscription platform:** built end to end for a client after a $2,600 development investment; the product generated $11,700 in customer payments in its first 45 days and reached 216+ paying users on a $40/month plan (client name private)
+- **SaaS subscription platform:** built end to end for a client who invested $2,600 in development. The product took in $11,700 in customer payments in its first 45 days and reached 216+ paying users on a $40/month plan (client name withheld)
 - **AI agents, RAG apps and automation** for businesses: chatbots, document Q&A and n8n / HubSpot workflows
 
 Most client repositories are private; I'm happy to walk through their architecture.
