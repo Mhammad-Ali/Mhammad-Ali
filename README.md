@@ -3,6 +3,7 @@
 </p>
 
 <p align="center">
+  <a href="https://muhammadali.app"><img src="https://img.shields.io/badge/Portfolio-muhammadali.app-4A6B00?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Portfolio: muhammadali.app" /></a>
   <a href="https://www.linkedin.com/in/muhammmadali07"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
   <a href="https://www.upwork.com/freelancers/~01fbea36da477f16a7"><img src="https://img.shields.io/badge/Upwork%20Top%20Rated%20Plus%20·%20100%25%20JSS-14A800?style=for-the-badge&logo=upwork&logoColor=white" alt="Upwork Top Rated Plus, 100% Job Success" /></a>
   <a href="mailto:alimohammad3588@gmail.com"><img src="https://img.shields.io/badge/alimohammad3588%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email alimohammad3588@gmail.com" /></a>
